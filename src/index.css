@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 25%, #10b981 50%, #0891b2 75%, #1e1b4b 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Smooth transitions */
+button, a {
+  transition: all 0.3s ease;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #10b981 0%, #0891b2 100%);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #059669 0%, #0369a1 100%);
+}
+
+/* Dashboard card styling */
+.bg-white {
+  @apply bg-slate-800/40 backdrop-blur-sm border border-slate-700/50;
+  color: inherit;
+}
+
+/* Table headers */
+.bg-gray-50 {
+  @apply bg-slate-700/30 border-slate-700/50;
+}
+
+/* Text color adjustments for dark background */
+.text-gray-900 {
+  @apply text-white;
+}
+
+.text-gray-700 {
+  @apply text-slate-200;
+}
+
+.text-gray-600 {
+  @apply text-slate-400;
+}
+
+.text-gray-500 {
+  @apply text-slate-500;
+}
+
+.text-gray-800 {
+  @apply text-slate-100;
+}
+
+.text-gray-400 {
+  @apply text-slate-500;
+}
+
+.border-gray-200 {
+  @apply border-slate-700/50;
+}
+
+.divide-gray-200 {
+  @apply divide-slate-700/50;
+}
